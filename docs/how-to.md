@@ -21,3 +21,4 @@
 - [`config.toml` reference](./container-system-config.md) — every configuration key, its default, and how to view your merged configuration.
 - Container machines — persistent Linux environments built from OCI images, with your home directory mounted in and the filesystem surviving stop/start. See [container-machine.md](./container-machine.md) for the full guide.
 - [Shell completions](./shell-completions.md) — generate and install completion scripts for `zsh`, `bash`, and `fish`.
+- [ObrStack UI specification](./obrstack-ui-spec.md) — proposal and detailed design specification (in Indonesian) for ObrStack, a native macOS GUI for managing `container`.

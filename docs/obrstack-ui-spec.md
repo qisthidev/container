@@ -383,7 +383,7 @@ Semua pemanggilan dibungkus service actor (§4.3) dengan timeout default, retry 
 | Stats polling | 1 Hz per container detail; ≤ 5% CPU app saat 10 stream aktif |
 | Memori baseline app | ≤ 250 MB |
 | Stabilitas | Tidak ada force-unwrap pada jalur XPC; crash-free sessions ≥ 99,5% |
-| Kompabilitas | macOS 26+, arm64; fitur ber-`#availability` mengikuti kemampuan host |
+| Kompatibilitas | macOS 26+, arm64; fitur ber-`#availability` mengikuti kemampuan host |
 
 ## 13. Distribusi & Notarisasi
 
